@@ -1,0 +1,398 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.02,0:00:06.03,Default,,0,0,0,,[SQUAWKING]
+Dialogue: 0,0:00:13.03,0:00:16.02,Default,,0,0,0,,- Gwen: WE ARE IN THE MIDDLE\NOF THE MIDDLE OF NOWHERE.
+Dialogue: 0,0:00:18.02,0:00:19.04,Default,,0,0,0,,UHH...
+Dialogue: 0,0:00:19.04,0:00:23.01,Default,,0,0,0,,- GRANDPA, CAN'T YOU\NCRANK UP THE AC?
+Dialogue: 0,0:00:23.02,0:00:25.03,Default,,0,0,0,,- I'M AFRAID\NIT'S AT MAXIMUM RIGHT NOW.
+Dialogue: 0,0:00:25.03,0:00:27.03,Default,,0,0,0,,WE'LL STOP\NAT THE NEXT GAS STATION.
+Dialogue: 0,0:00:27.03,0:00:30.03,Default,,0,0,0,,- WE'LL BE GRILLED CHEESE\NBY THEN!
+Dialogue: 0,0:00:30.03,0:00:31.03,Default,,0,0,0,,- THAT'S IT.
+Dialogue: 0,0:00:31.03,0:00:33.04,Default,,0,0,0,,TIME TO GO SMALL TO GET COOL.
+Dialogue: 0,0:00:49.02,0:00:50.02,Default,,0,0,0,,OK.
+Dialogue: 0,0:00:50.02,0:00:53.02,Default,,0,0,0,,RECALIBRATE THE FREON\NEVAPORATION CYCLE,
+Dialogue: 0,0:00:53.02,0:00:55.02,Default,,0,0,0,,EXPAND\NTHE EXPANSION VALVES,
+Dialogue: 0,0:00:55.02,0:00:58.02,Default,,0,0,0,,AND REALIGN\NTHESE CONDENSER CORDS.
+Dialogue: 0,0:00:58.02,0:01:00.04,Default,,0,0,0,,- ARE YOU SURE YOU KNOW\NWHAT YOU'RE DOING?
+Dialogue: 0,0:01:01.02,0:01:05.03,Default,,0,0,0,,- ONE MORE SECOND,\NAND IT'S ICE CUBE CITY.
+Dialogue: 0,0:01:05.03,0:01:09.02,Default,,0,0,0,,[SPUTTERING]
+Dialogue: 0,0:01:09.02,0:01:10.04,Default,,0,0,0,,THIS DOESN'T LOOK GOOD.
+Dialogue: 0,0:01:10.04,0:01:13.02,Default,,0,0,0,,- [COUGHING]
+Dialogue: 0,0:01:13.02,0:01:16.01,Default,,0,0,0,,- GUESS THAT DIDN'T GO\NAS PLANNED, HUH?
+Dialogue: 0,0:01:16.02,0:01:18.04,Default,,0,0,0,,- [GASP]
+Dialogue: 0,0:01:18.04,0:01:21.03,Default,,0,0,0,,- WHAT'S THAT DOING\NIN THE MIDDLE OF THE DESERT?
+Dialogue: 0,0:01:21.03,0:01:23.03,Default,,0,0,0,,- GRANDPA, CAN WE CHECK IT OUT?
+Dialogue: 0,0:01:23.03,0:01:24.04,Default,,0,0,0,,PLEASE?
+Dialogue: 0,0:01:24.04,0:01:25.04,Default,,0,0,0,,- SURE.
+Dialogue: 0,0:01:25.04,0:01:27.03,Default,,0,0,0,,DON'T SWEAT IT.
+Dialogue: 0,0:01:27.04,0:01:29.03,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:01:29.02,0:01:30.02,Default,,0,0,0,,UH, SORRY.
+Dialogue: 0,0:01:30.03,0:01:32.02,Default,,0,0,0,,JUST COULDN'T HELP MYSELF.
+Dialogue: 0,0:01:35.04,0:01:37.03,Default,,0,0,0,,- GIANT TOY SOLDIERS?
+Dialogue: 0,0:01:37.03,0:01:39.03,Default,,0,0,0,,IN DEATH VALLEY?
+Dialogue: 0,0:01:39.03,0:01:40.04,Default,,0,0,0,,- HMM.
+Dialogue: 0,0:01:40.04,0:01:44.01,Default,,0,0,0,,THERE MUST HAVE BEEN ONE OF\NTHOSE HOLIDAY THEME PARKS HERE.
+Dialogue: 0,0:01:44.02,0:01:46.04,Default,,0,0,0,,THEY PROBABLY PACKED UP AND LEFT\NAND FORGOT THIS THING.
+Dialogue: 0,0:01:50.02,0:01:52.03,Default,,0,0,0,,- DO YOU FEEL THAT COLD AIR?
+Dialogue: 0,0:02:00.04,0:02:02.03,Default,,0,0,0,,- [GASP]
+Dialogue: 0,0:02:13.02,0:02:17.02,Default,,0,0,0,,- WHAT IS ALL OF THIS?
+Dialogue: 0,0:02:17.02,0:02:19.02,Default,,0,0,0,,- [CHUCKLING]
+Dialogue: 0,0:02:19.02,0:02:20.03,Default,,0,0,0,,COULD IT BE?
+Dialogue: 0,0:02:20.03,0:02:22.04,Default,,0,0,0,,HAS HE FINALLY ARRIVED?
+Dialogue: 0,0:02:31.02,0:02:34.04,Default,,0,0,0,,♪♪ IT STARTED WHEN AN ALIEN\NDEVICE DID WHAT IT DID ♪ ♪
+Dialogue: 0,0:02:35.01,0:02:38.02,Default,,0,0,0,,♪ ♪ AND STUCK ITSELF UPON HIS\NWRIST WITH SECRETS THAT\NIT HID ♪
+Dialogue: 0,0:02:38.02,0:02:41.02,Default,,0,0,0,,♪ ♪ NOW HE'S GOT SUPER POWERS\NHE'S NO ORDINARY KID ♪ ♪
+Dialogue: 0,0:02:41.03,0:02:44.02,Default,,0,0,0,,♪ ♪ HE'S BEN 10 ♪ ♪
+Dialogue: 0,0:02:44.02,0:02:45.03,Default,,0,0,0,,♪ - ♪ BEN 10 ♪ ♪
+Dialogue: 0,0:02:45.03,0:02:47.02,Default,,0,0,0,,♪ - ♪ SO IF YOU SEE HIM\NYOU MIGHT BE IN ♪ ♪
+Dialogue: 0,0:02:47.02,0:02:48.04,Default,,0,0,0,,♪ ♪ FOR A BIG SURPRISE ♪ ♪
+Dialogue: 0,0:02:48.04,0:02:52.03,Default,,0,0,0,,♪ ♪ HE'LL TURN INTO AN ALIEN\NBEFORE YOUR VERY EYES ♪ ♪
+Dialogue: 0,0:02:52.03,0:02:54.03,Default,,0,0,0,,♪ ♪ HE'S FUNNY, FREAKY,\NFAST AND STRONG ♪ ♪
+Dialogue: 0,0:02:54.03,0:02:55.03,Default,,0,0,0,,♪ ♪ HE'S EVERY SHAPE AND SIZE ♪
+Dialogue: 0,0:02:55.04,0:02:58.03,Default,,0,0,0,,♪ ♪ HE'S BEN 10 ♪ ♪
+Dialogue: 0,0:02:58.03,0:02:59.04,Default,,0,0,0,,♪♪ BEN 10 ♪ ♪
+Dialogue: 0,0:02:59.03,0:03:01.01,Default,,0,0,0,,♪  ALL NEW POWERS ♪ ♪
+Dialogue: 0,0:03:01.02,0:03:02.04,Default,,0,0,0,,♪ ♪ HE'S ON THE CASE ♪ ♪
+Dialogue: 0,0:03:02.04,0:03:04.02,Default,,0,0,0,,♪ ♪ FIGHTING ALL EVIL ♪ ♪
+Dialogue: 0,0:03:04.03,0:03:06.03,Default,,0,0,0,,♪ ♪ FROM EARTH OR SPACE ♪ ♪
+Dialogue: 0,0:03:06.03,0:03:09.04,Default,,0,0,0,,♪ ♪ HE'LL NEVER STOP\N'TIL HE MAKES THEM PAY♪ ♪
+Dialogue: 0,0:03:09.04,0:03:13.02,Default,,0,0,0,,♪ ♪ 'CAUSE HE'S THE BADDEST KID\NTO EVER SAVE THE DAY ♪ ♪
+Dialogue: 0,0:03:13.02,0:03:16.03,Default,,0,0,0,,♪ ♪ BEN 10 ♪ ♪ ♪
+Dialogue: 0,0:03:16.03,0:03:18.03,Default,,0,0,0,,♪♪ BEN 10 ♪ ♪
+Dialogue: 0,0:03:18.04,0:03:20.03,Default,,0,0,0,,♪  BEN 10 ♪ ♪
+Dialogue: 0,0:03:20.03,0:03:23.02,Default,,0,0,0,,♪  10, 10, 10 ♪ ♪
+Dialogue: 0,0:03:30.03,0:03:32.02,Default,,0,0,0,,- SNOW?
+Dialogue: 0,0:03:32.02,0:03:33.03,Default,,0,0,0,,UHH!
+Dialogue: 0,0:03:33.03,0:03:35.02,Default,,0,0,0,,- WHICH MEANS ONE THING--
+Dialogue: 0,0:03:35.02,0:03:37.03,Default,,0,0,0,,SNOWBALLS!
+Dialogue: 0,0:03:38.03,0:03:41.04,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:03:41.04,0:03:43.03,Default,,0,0,0,,- SNOW ANGEL.
+Dialogue: 0,0:03:43.03,0:03:44.03,Default,,0,0,0,,- HA HA!
+Dialogue: 0,0:03:44.03,0:03:47.03,Default,,0,0,0,,NOW THIS IS WHAT\NI CALL CHILLING OUT.
+Dialogue: 0,0:03:47.03,0:03:51.03,Default,,0,0,0,,- I WONDER WHERE THEY KEEP\NTHE SNOW-MAKING MACHINES.
+Dialogue: 0,0:03:51.03,0:03:54.04,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:03:54.04,0:03:57.02,Default,,0,0,0,,I AM WARNING YOU.
+Dialogue: 0,0:03:57.02,0:03:58.02,Default,,0,0,0,,- [GASP]
+Dialogue: 0,0:03:58.02,0:04:00.03,Default,,0,0,0,,- YOU'RE MESSING\NWITH AN OLD PRO.
+Dialogue: 0,0:04:02.04,0:04:05.04,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:04:05.04,0:04:07.03,Default,,0,0,0,,- Gwen: GOTTA ADMIT.
+Dialogue: 0,0:04:07.03,0:04:09.01,Default,,0,0,0,,THEY'RE USING SOME\NFANCY SPECIAL EFFECTS
+Dialogue: 0,0:04:09.02,0:04:12.03,Default,,0,0,0,,TO KEEP US FROM SEEING\NTHE VILLAGE FROM OUTSIDE.
+Dialogue: 0,0:04:12.02,0:04:15.02,Default,,0,0,0,,- THE WHOLE TOWN\NMUST BE AIR CONDITIONED.
+Dialogue: 0,0:04:18.02,0:04:19.02,Default,,0,0,0,,- ARE THOSE...
+Dialogue: 0,0:04:19.02,0:04:20.02,Default,,0,0,0,,- ELVES?
+Dialogue: 0,0:04:20.02,0:04:21.04,Default,,0,0,0,,YEAH, I THINK SO.
+Dialogue: 0,0:04:21.04,0:04:23.02,Default,,0,0,0,,- [CHUCKLE]
+Dialogue: 0,0:04:23.02,0:04:25.04,Default,,0,0,0,,I WONDER WHERE THEY KEEP\NTHEIR REINDEER AROUND HERE.
+Dialogue: 0,0:04:25.04,0:04:28.02,Default,,0,0,0,,- UH, RIGHT HERE.
+Dialogue: 0,0:04:49.02,0:04:50.03,Default,,0,0,0,,[FANFARE PLAYS]
+Dialogue: 0,0:04:50.03,0:04:51.04,Default,,0,0,0,,- OOH!
+Dialogue: 0,0:04:51.04,0:04:54.03,Default,,0,0,0,,- YOU KNOW, BEING HERE\NMAKES ME REALIZE
+Dialogue: 0,0:04:54.03,0:04:56.04,Default,,0,0,0,,THAT THE 3 OF US HAVE\NNEVER SPENT A CHRISTMAS
+Dialogue: 0,0:04:56.04,0:04:58.04,Default,,0,0,0,,ALL TOGETHER.
+Dialogue: 0,0:04:58.04,0:05:00.04,Default,,0,0,0,,- HUH.\NYOU'RE RIGHT.
+Dialogue: 0,0:05:00.04,0:05:02.02,Default,,0,0,0,,- OUR FAMILIES DO\NGET PRETTY BUSY
+Dialogue: 0,0:05:02.03,0:05:04.02,Default,,0,0,0,,THAT TIME OF YEAR.
+Dialogue: 0,0:05:04.02,0:05:06.02,Default,,0,0,0,,I MEAN, WITH ALL\NTHE HOLIDAY PARTIES.
+Dialogue: 0,0:05:06.02,0:05:08.02,Default,,0,0,0,,HAVING TO SHOP 'TIL YOU DROP.
+Dialogue: 0,0:05:08.02,0:05:09.04,Default,,0,0,0,,VACATIONS, YOU KNOW?
+Dialogue: 0,0:05:09.04,0:05:12.02,Default,,0,0,0,,- YEAH, WELL, MAYBE THAT'LL\NCHANGE ONE OF THESE YEARS
+Dialogue: 0,0:05:12.02,0:05:15.04,Default,,0,0,0,,SO WE CAN ALL SPEND A NICE,\NRELAXING HOLIDAY TOGETHER.
+Dialogue: 0,0:05:16.02,0:05:17.02,Default,,0,0,0,,- UH...
+Dialogue: 0,0:05:17.02,0:05:18.03,Default,,0,0,0,,YEAH.
+Dialogue: 0,0:05:18.03,0:05:20.03,Default,,0,0,0,,WELL, I'M GONNA GO HIT\NTHE BOBSLED RIDE.
+Dialogue: 0,0:05:20.03,0:05:24.02,Default,,0,0,0,,- ICE SKATING FOR ME.
+Dialogue: 0,0:05:24.02,0:05:25.04,Default,,0,0,0,,- HEH HEH HEH.
+Dialogue: 0,0:05:25.04,0:05:28.04,Default,,0,0,0,,WELL, SO MUCH\NFOR THAT EVER HAPPENING.
+Dialogue: 0,0:05:30.02,0:05:30.05,Default,,0,0,0,,- YEAH!
+Dialogue: 0,0:05:30.04,0:05:32.02,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:05:32.02,0:05:34.04,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:05:34.04,0:05:36.03,Default,,0,0,0,,HO HO!
+Dialogue: 0,0:05:49.04,0:05:51.04,Default,,0,0,0,,- THE LAUGH IS NOT QUITE RIGHT,
+Dialogue: 0,0:05:51.04,0:05:54.03,Default,,0,0,0,,AND IT APPEARS\NHE'S DECIDED TO SHAVE
+Dialogue: 0,0:05:54.03,0:05:56.03,Default,,0,0,0,,BUT IT LOOKS\NLIKE IT WILL BE
+Dialogue: 0,0:05:56.04,0:05:59.02,Default,,0,0,0,,A PERFECTLY PERFECT FIT.
+Dialogue: 0,0:05:59.02,0:06:03.04,Default,,0,0,0,,- YOU MUST COME WITH US.
+Dialogue: 0,0:06:03.04,0:06:06.03,Default,,0,0,0,,- OH, I--I'M SORRY.\NI DIDN'T SEE ANYBODY AROUND.
+Dialogue: 0,0:06:06.03,0:06:08.04,Default,,0,0,0,,WHO CAN I PAY FOR THE COCOA?
+Dialogue: 0,0:06:16.03,0:06:18.03,Default,,0,0,0,,- I'M MR. JINGLES.
+Dialogue: 0,0:06:18.03,0:06:21.02,Default,,0,0,0,,I WANT TO WELCOME YOU\NTO HOLIDAY VILLAGE.
+Dialogue: 0,0:06:21.02,0:06:24.03,Default,,0,0,0,,I'M SO HAPPY WE FINALLY\NHAVE A CHANCE TO MEET.
+Dialogue: 0,0:06:24.04,0:06:27.03,Default,,0,0,0,,- WELL, NICE PLACE\NYOU HAVE HERE.
+Dialogue: 0,0:06:27.02,0:06:29.02,Default,,0,0,0,,- THANK YOU SO MUCH.
+Dialogue: 0,0:06:29.02,0:06:32.03,Default,,0,0,0,,I'VE BEEN SO WORRIED IT WOULDN'T\NMEET WITH YOUR APPROVAL.
+Dialogue: 0,0:06:32.04,0:06:34.03,Default,,0,0,0,,- MY APPROVAL?
+Dialogue: 0,0:06:34.03,0:06:37.02,Default,,0,0,0,,- WHY, OF COURSE, MR. CLAUS.
+Dialogue: 0,0:06:37.02,0:06:39.03,Default,,0,0,0,,IS IT OK IF I CALL YOU SANTA?
+Dialogue: 0,0:06:39.03,0:06:41.01,Default,,0,0,0,,- HEH HEH HEH.
+Dialogue: 0,0:06:41.02,0:06:43.04,Default,,0,0,0,,I THINK YOU HAVE ME CONFUSED\NWITH SOMEONE ELSE.
+Dialogue: 0,0:06:43.04,0:06:45.03,Default,,0,0,0,,SAY, YOU WOULDN'T KNOW\NANYONE AROUND HERE
+Dialogue: 0,0:06:45.04,0:06:48.02,Default,,0,0,0,,WHO CAN FIX\NAN AIR CONDITIONING UNIT?
+Dialogue: 0,0:06:48.02,0:06:50.03,Default,,0,0,0,,WE REALLY NEED TO GET BACK\NON THE ROAD.
+Dialogue: 0,0:06:50.03,0:06:51.04,Default,,0,0,0,,- OH, MY GOSH.
+Dialogue: 0,0:06:51.04,0:06:53.02,Default,,0,0,0,,GOOD HEAVENS, NO.
+Dialogue: 0,0:06:53.02,0:06:54.03,Default,,0,0,0,,YOU CAN'T GO ANYWHERE.
+Dialogue: 0,0:06:54.03,0:06:55.04,Default,,0,0,0,,YOU BELONG HERE.
+Dialogue: 0,0:06:56.02,0:06:59.02,Default,,0,0,0,,I CREATED HOLIDAY VILLAGE\NJUST FOR YOU.
+Dialogue: 0,0:07:11.02,0:07:12.02,Default,,0,0,0,,THERE.
+Dialogue: 0,0:07:12.02,0:07:13.04,Default,,0,0,0,,THAT'S BETTER.
+Dialogue: 0,0:07:17.02,0:07:19.02,Default,,0,0,0,,- [GRUNTING]
+Dialogue: 0,0:07:22.03,0:07:24.04,Default,,0,0,0,,- WE REALLY NEED\NTO FIND GRANDPA.
+Dialogue: 0,0:07:24.04,0:07:26.02,Default,,0,0,0,,- WHY?
+Dialogue: 0,0:07:26.02,0:07:27.04,Default,,0,0,0,,HE'S USED TO NOT BEING WITH US\NON CHRISTMAS.
+Dialogue: 0,0:07:28.01,0:07:29.04,Default,,0,0,0,,BET HE'S HAVING FUN.
+Dialogue: 0,0:07:29.04,0:07:32.03,Default,,0,0,0,,- [GRUNTING]
+Dialogue: 0,0:07:32.03,0:07:35.03,Default,,0,0,0,,- I'M SO SORRY ABOUT\NTHE JOYSTICK CONTROLLER,
+Dialogue: 0,0:07:35.03,0:07:38.04,Default,,0,0,0,,BUT I THOUGHT YOU MIGHT HAVE\NOTHER CHORES TO ATTEND TO.
+Dialogue: 0,0:07:38.04,0:07:40.03,Default,,0,0,0,,AND I NEED TO MAKE SURE\NYOU FULFILL
+Dialogue: 0,0:07:40.03,0:07:43.04,Default,,0,0,0,,YOUR RESPONSIBILITY\NTO ME FIRST.
+Dialogue: 0,0:07:43.04,0:07:48.02,Default,,0,0,0,,NOW, MAY I PRESENT\NYOUR WORKSHOP, SANTA.
+Dialogue: 0,0:07:48.02,0:07:50.03,Default,,0,0,0,,- I AM NOT SANTA.
+Dialogue: 0,0:07:50.03,0:07:53.01,Default,,0,0,0,,- ATTENTION, MY ELVES.
+Dialogue: 0,0:07:53.02,0:07:58.02,Default,,0,0,0,,I HAVE THE MOST WONDERFUL\NSURPRISE.
+Dialogue: 0,0:07:58.02,0:07:59.03,Default,,0,0,0,,- [GRUNT]
+Dialogue: 0,0:07:59.03,0:08:01.02,Default,,0,0,0,,- OOH, IT'S SANTA!
+Dialogue: 0,0:08:01.02,0:08:03.02,Default,,0,0,0,,- HOORAY! HOORAY!
+Dialogue: 0,0:08:03.02,0:08:04.04,Default,,0,0,0,,- AS SOON AS MY TOYS\NARE PERFECT,
+Dialogue: 0,0:08:04.04,0:08:08.02,Default,,0,0,0,,YOU'LL HAVE GIFTS GALORE\NTO DELIVER.
+Dialogue: 0,0:08:09.03,0:08:12.03,Default,,0,0,0,,UNTIL THEN, JUST SIT AND RELAX.
+Dialogue: 0,0:08:12.03,0:08:14.02,Default,,0,0,0,,OH, AND I ALMOST FORGOT.
+Dialogue: 0,0:08:14.02,0:08:18.02,Default,,0,0,0,,THANK YOU SO MUCH FOR BRINGING\NTHOSE LOVELY CHILDREN WITH YOU.
+Dialogue: 0,0:08:18.02,0:08:20.03,Default,,0,0,0,,I CAN ALWAYS USE MORE ELVES.
+Dialogue: 0,0:08:32.04,0:08:36.03,Default,,0,0,0,,- I, UH, DON'T THINK THEY WANT\NTO SING CHRISTMAS CAROLS.
+Dialogue: 0,0:08:46.02,0:08:47.03,Default,,0,0,0,,- IT'S JINGLE'S GUARDS!
+Dialogue: 0,0:08:47.03,0:08:49.03,Default,,0,0,0,,YOU MUST SKEDADDLE!
+Dialogue: 0,0:08:49.03,0:08:51.02,Default,,0,0,0,,- UH, WHAT-LE?
+Dialogue: 0,0:08:51.02,0:08:53.02,Default,,0,0,0,,- IT MUST MEAN RUN!
+Dialogue: 0,0:09:02.03,0:09:04.02,Default,,0,0,0,,- WHOA, MEGA WEIRD.
+Dialogue: 0,0:09:04.02,0:09:06.02,Default,,0,0,0,,NINJA NUTCRACKERS.
+Dialogue: 0,0:09:06.02,0:09:07.04,Default,,0,0,0,,WELL, IT'S TIME\NTHOSE WOODEN NUTCRACKERS
+Dialogue: 0,0:09:07.04,0:09:09.02,Default,,0,0,0,,BECAME FIREWOOD.
+Dialogue: 0,0:09:09.03,0:09:12.05,Default,,0,0,0,,GO, HEATBLAST!
+Dialogue: 0,0:09:13.02,0:09:14.05,Default,,0,0,0,,AW, MAN!
+Dialogue: 0,0:09:20.03,0:09:22.02,Default,,0,0,0,,COOL!\NPEPPERMINT.
+Dialogue: 0,0:09:24.04,0:09:26.02,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:09:26.02,0:09:28.04,Default,,0,0,0,,I'VE NEVER ACCELERATED\NON ICE BEFORE.
+Dialogue: 0,0:09:28.04,0:09:29.04,Default,,0,0,0,,- REALLY?
+Dialogue: 0,0:09:29.04,0:09:31.04,Default,,0,0,0,,GEE, YOU COULD'VE FOOLED ME.
+Dialogue: 0,0:09:44.01,0:09:45.03,Default,,0,0,0,,- OUCH! UHH!
+Dialogue: 0,0:09:58.03,0:10:00.02,Default,,0,0,0,,- [GRUNTING]
+Dialogue: 0,0:10:04.04,0:10:06.02,Default,,0,0,0,,- EARTH TO XLR8.
+Dialogue: 0,0:10:06.02,0:10:08.03,Default,,0,0,0,,WE DON'T HAVE TIME\NFOR A SNOWBALL FIGHT.
+Dialogue: 0,0:10:08.03,0:10:12.03,Default,,0,0,0,,- I WAS THINKING MORE LIKE\NA SNOWBALL SLAUGHTERFEST.
+Dialogue: 0,0:10:23.03,0:10:25.02,Default,,0,0,0,,- I NEVER THOUGHT\NI'D SAY THIS TO YOU,
+Dialogue: 0,0:10:25.02,0:10:27.02,Default,,0,0,0,,BUT GOOD THINKING.
+Dialogue: 0,0:10:27.02,0:10:29.02,Default,,0,0,0,,- THAT WAS REALLY SPIFFY!
+Dialogue: 0,0:10:29.02,0:10:30.04,Default,,0,0,0,,- SPIFFY?
+Dialogue: 0,0:10:30.04,0:10:31.04,Default,,0,0,0,,SKEDADDLE?
+Dialogue: 0,0:10:31.04,0:10:33.04,Default,,0,0,0,,DUDE, DON'T YOU KNOW ENGLISH?
+Dialogue: 0,0:10:33.04,0:10:35.02,Default,,0,0,0,,- DUDE?
+Dialogue: 0,0:10:35.02,0:10:36.03,Default,,0,0,0,,- DO YOU WORK HERE?
+Dialogue: 0,0:10:36.03,0:10:38.04,Default,,0,0,0,,- YES.\NAND IF YOU DON'T LEAVE NOW,
+Dialogue: 0,0:10:38.04,0:10:40.02,Default,,0,0,0,,YOU WILL FALL UNDER THE CURSE\NOF THE VILLAGE
+Dialogue: 0,0:10:40.02,0:10:43.01,Default,,0,0,0,,AND BECOME\NONE OF US AS WELL.
+Dialogue: 0,0:10:43.02,0:10:44.04,Default,,0,0,0,,- ME? AN ELF?
+Dialogue: 0,0:10:44.04,0:10:46.03,Default,,0,0,0,,YEAH, RIGHT.
+Dialogue: 0,0:10:46.03,0:10:48.02,Default,,0,0,0,,- UH, BEN?
+Dialogue: 0,0:10:48.02,0:10:50.03,Default,,0,0,0,,YOU MIGHT WANT\NTO CHECK OUT YOUR EARS.
+Dialogue: 0,0:10:52.01,0:10:53.02,Default,,0,0,0,,- HUH?
+Dialogue: 0,0:10:53.03,0:10:55.02,Default,,0,0,0,,OOH...
+Dialogue: 0,0:10:55.02,0:10:58.02,Default,,0,0,0,,WELL, IT LOOKS LIKE\NI'M NOT THE ONLY ONE.
+Dialogue: 0,0:10:58.02,0:11:00.04,Default,,0,0,0,,- OH, I SO CAN'T GO ELF.
+Dialogue: 0,0:11:01.02,0:11:03.04,Default,,0,0,0,,POINTY EARS WILL\NNEVER BE IN FASHION.
+Dialogue: 0,0:11:03.03,0:11:05.04,Default,,0,0,0,,- WE NEED\NTO GET GRANDPA AND GO.
+Dialogue: 0,0:11:05.04,0:11:07.03,Default,,0,0,0,,- THAT MIGHT NOT BE POSSIBLE.
+Dialogue: 0,0:11:07.03,0:11:09.02,Default,,0,0,0,,MR. JINGLES HAS HIM.
+Dialogue: 0,0:11:09.02,0:11:12.02,Default,,0,0,0,,HE BELIEVES YOUR GRANDPA\NIS SANTA CLAUS.
+Dialogue: 0,0:11:17.03,0:11:19.04,Default,,0,0,0,,- I KNOW WHY YOU LOOK\NSO UNHAPPY.
+Dialogue: 0,0:11:19.04,0:11:21.04,Default,,0,0,0,,YOU'VE HAD\NNOTHING TO LAUGH ABOUT.
+Dialogue: 0,0:11:23.03,0:11:24.02,Default,,0,0,0,,HERE.
+Dialogue: 0,0:11:24.02,0:11:26.04,Default,,0,0,0,,LET ME CHANGE THAT.
+Dialogue: 0,0:11:27.02,0:11:28.02,Default,,0,0,0,,- STOP.
+Dialogue: 0,0:11:28.02,0:11:28.05,Default,,0,0,0,,NO.
+Dialogue: 0,0:11:29.01,0:11:29.03,Default,,0,0,0,,HEH HEH...
+Dialogue: 0,0:11:29.04,0:11:31.02,Default,,0,0,0,,NO, NOT THAT. NO.
+Dialogue: 0,0:11:31.02,0:11:33.02,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:11:33.02,0:11:34.03,Default,,0,0,0,,HO HO HO!
+Dialogue: 0,0:11:34.03,0:11:35.03,Default,,0,0,0,,HO HO HO HO HO HO!
+Dialogue: 0,0:11:35.04,0:11:37.02,Default,,0,0,0,,- [CHEERING]
+Dialogue: 0,0:11:37.02,0:11:39.04,Default,,0,0,0,,- HO HO HO HO HO!
+Dialogue: 0,0:11:41.04,0:11:43.04,Default,,0,0,0,,- WHOA.\NWHAT JUST HAPPENED?
+Dialogue: 0,0:11:43.04,0:11:45.03,Default,,0,0,0,,- WE'RE RUNNING OUT OF TIME.
+Dialogue: 0,0:11:45.03,0:11:48.02,Default,,0,0,0,,IF YOU DON'T LEAVE SOON,\NYOU'LL BE STUCK HERE FOREVER!
+Dialogue: 0,0:11:48.02,0:11:50.02,Default,,0,0,0,,- NOT WITHOUT GRANDPA.
+Dialogue: 0,0:11:58.03,0:12:00.02,Default,,0,0,0,,- SKEDADDLE!
+Dialogue: 0,0:12:08.03,0:12:10.02,Default,,0,0,0,,- UHH!
+Dialogue: 0,0:12:12.03,0:12:14.03,Default,,0,0,0,,- QUICK, IN HERE!
+Dialogue: 0,0:12:20.03,0:12:21.03,Default,,0,0,0,,- WHO'S THAT?
+Dialogue: 0,0:12:21.04,0:12:24.02,Default,,0,0,0,,- MR. JINGLES.
+Dialogue: 0,0:12:24.02,0:12:25.04,Default,,0,0,0,,- AND THAT'S YOU.
+Dialogue: 0,0:12:25.04,0:12:27.03,Default,,0,0,0,,WHEN WAS THAT TAKEN?
+Dialogue: 0,0:12:27.03,0:12:30.03,Default,,0,0,0,,- WHY, JUST A FEW DAYS AGO.
+Dialogue: 0,0:12:30.03,0:12:32.02,Default,,0,0,0,,- IN WHAT YEAR?
+Dialogue: 0,0:12:32.02,0:12:34.03,Default,,0,0,0,,- 1932, OF COURSE.
+Dialogue: 0,0:12:34.03,0:12:37.03,Default,,0,0,0,,[BANGING]
+Dialogue: 0,0:12:40.04,0:12:42.04,Default,,0,0,0,,FOLLOW ME.
+Dialogue: 0,0:12:49.03,0:12:51.02,Default,,0,0,0,,- AAH!
+Dialogue: 0,0:12:52.02,0:12:54.03,Default,,0,0,0,,UHH!
+Dialogue: 0,0:12:59.02,0:13:01.02,Default,,0,0,0,,- HOW DO WE GET\NOUR GRANDPA BACK?
+Dialogue: 0,0:13:01.03,0:13:04.02,Default,,0,0,0,,- FIRST, YOU'D HAVE TO DESTROY\NTHE JINGILATOR,
+Dialogue: 0,0:13:04.02,0:13:06.02,Default,,0,0,0,,MR. JINGLES' MACHINE.
+Dialogue: 0,0:13:06.02,0:13:08.02,Default,,0,0,0,,IT'S WHAT MAKES\NEVERYTHING HERE MAGICAL.
+Dialogue: 0,0:13:08.02,0:13:10.03,Default,,0,0,0,,BUT THE ENTRANCE\NTO HIS WORKSHOP IS GUARDED.
+Dialogue: 0,0:13:10.03,0:13:12.03,Default,,0,0,0,,YOU WON'T BE ABLE TO GET IN.
+Dialogue: 0,0:13:12.03,0:13:14.03,Default,,0,0,0,,- OH, YEAH?
+Dialogue: 0,0:13:19.04,0:13:23.03,Default,,0,0,0,,REMEMBER, YOU'RE A REINDEER.
+Dialogue: 0,0:13:23.04,0:13:26.03,Default,,0,0,0,,UH, HE'S FROM EUROPE.
+Dialogue: 0,0:13:31.02,0:13:33.03,Default,,0,0,0,,- THE FACTORY IS\NSEVERAL LEVELS BELOW.
+Dialogue: 0,0:13:35.04,0:13:36.04,Default,,0,0,0,,- [SNORT]
+Dialogue: 0,0:13:36.04,0:13:38.03,Default,,0,0,0,,- [GASP]
+Dialogue: 0,0:13:41.02,0:13:42.04,Default,,0,0,0,,MUSH!
+Dialogue: 0,0:13:44.01,0:13:45.03,Default,,0,0,0,,[TRAIN WHISTLE BLOWS]
+Dialogue: 0,0:13:51.02,0:13:52.04,Default,,0,0,0,,[WHISTLE BLOWS]
+Dialogue: 0,0:13:57.04,0:13:59.04,Default,,0,0,0,,[WHISTLE BLOWS]
+Dialogue: 0,0:14:15.03,0:14:17.02,Default,,0,0,0,,- AAH!
+Dialogue: 0,0:14:27.03,0:14:29.02,Default,,0,0,0,,- UHH!
+Dialogue: 0,0:14:31.04,0:14:33.03,Default,,0,0,0,,- WELL, WELL.
+Dialogue: 0,0:14:33.03,0:14:35.02,Default,,0,0,0,,IT LOOKS LIKE OUR NEW ELVES
+Dialogue: 0,0:14:35.02,0:14:37.02,Default,,0,0,0,,COULDN'T WAIT TO GET STARTED.
+Dialogue: 0,0:14:37.02,0:14:40.03,Default,,0,0,0,,AND, ELSGOOD, YOU KNOW\NHOW I FROWN UPON MY ELVES
+Dialogue: 0,0:14:40.04,0:14:42.03,Default,,0,0,0,,THINKING FOR THEMSELVES.
+Dialogue: 0,0:14:45.02,0:14:46.04,Default,,0,0,0,,YOU'RE ALL WELL AWARE\NOF OUR MOTTO
+Dialogue: 0,0:14:46.04,0:14:49.03,Default,,0,0,0,,IN HOLIDAY VILLAGE.
+Dialogue: 0,0:14:49.04,0:14:53.02,Default,,0,0,0,,- A HAPPY ELF IS A BUSY ELF.
+Dialogue: 0,0:14:58.02,0:15:00.03,Default,,0,0,0,,- GRANDPA.
+Dialogue: 0,0:15:00.04,0:15:02.03,Default,,0,0,0,,- HE MUST BE CONTROLLING HIM.
+Dialogue: 0,0:15:03.04,0:15:06.02,Default,,0,0,0,,- I WANT MY GRANDPA BACK.
+Dialogue: 0,0:15:06.02,0:15:07.04,Default,,0,0,0,,- I WISH I COULD OBLIGE,
+Dialogue: 0,0:15:08.01,0:15:10.03,Default,,0,0,0,,BUT IT WOULDN'T BE POLITE\NTO RETURN A GIFT
+Dialogue: 0,0:15:10.03,0:15:12.03,Default,,0,0,0,,AS SPECIAL AS MR. CLAUS.
+Dialogue: 0,0:15:12.04,0:15:16.02,Default,,0,0,0,,NOW, PUT THEM\NON THE ASSEMBLY LINE.
+Dialogue: 0,0:15:22.02,0:15:24.01,Default,,0,0,0,,[CHIMING]
+Dialogue: 0,0:15:31.03,0:15:33.03,Default,,0,0,0,,- I'M SPIT UP SALLY.
+Dialogue: 0,0:15:33.03,0:15:35.02,Default,,0,0,0,,WATCH ME SPIT UP.
+Dialogue: 0,0:15:35.02,0:15:36.02,Default,,0,0,0,,SPIT UP.
+Dialogue: 0,0:15:36.03,0:15:37.03,Default,,0,0,0,,SPIT UP.
+Dialogue: 0,0:15:37.03,0:15:39.02,Default,,0,0,0,,- UGH! ICK!
+Dialogue: 0,0:15:39.02,0:15:41.02,Default,,0,0,0,,- HOW WILL SANTA EVER BE\NABLE TO DELIVER THIS
+Dialogue: 0,0:15:41.02,0:15:42.04,Default,,0,0,0,,IF IT'S NOT PERFECT?
+Dialogue: 0,0:15:42.04,0:15:44.04,Default,,0,0,0,,MY TOYS MUST BE PERFECT.
+Dialogue: 0,0:15:44.04,0:15:48.01,Default,,0,0,0,,EVERYTHING MUST BE\NPERFECT ON CHRISTMAS.
+Dialogue: 0,0:15:48.02,0:15:50.03,Default,,0,0,0,,PERFECT, PERFECT, PERFECT.
+Dialogue: 0,0:15:53.04,0:15:55.02,Default,,0,0,0,,- THAT'S THE JINGILATOR.
+Dialogue: 0,0:15:55.02,0:16:00.03,Default,,0,0,0,,TIME IS RUNNING OUT!
+Dialogue: 0,0:16:00.03,0:16:02.03,Default,,0,0,0,,- WHAT WE NEED\NIS A DISTRACTION.
+Dialogue: 0,0:16:02.03,0:16:04.02,Default,,0,0,0,,- [SNORTING]
+Dialogue: 0,0:16:08.01,0:16:10.02,Default,,0,0,0,,[SNIFFING]
+Dialogue: 0,0:16:10.03,0:16:13.03,Default,,0,0,0,,[SQUEALING]
+Dialogue: 0,0:16:13.03,0:16:16.02,Default,,0,0,0,,- ALL I WANT FOR CHRISTMAS\NARE 4 BIG ARMS.
+Dialogue: 0,0:16:21.03,0:16:23.02,Default,,0,0,0,,AW, MAN!
+Dialogue: 0,0:16:23.02,0:16:26.03,Default,,0,0,0,,WELL, I GUESS IF AT FIRST\NYOU DON'T SUCCEED...
+Dialogue: 0,0:16:26.02,0:16:28.01,Default,,0,0,0,,- [GRUNTING]
+Dialogue: 0,0:16:35.02,0:16:36.04,Default,,0,0,0,,- STOP HIM!
+Dialogue: 0,0:16:44.02,0:16:45.04,Default,,0,0,0,,- UHH!
+Dialogue: 0,0:16:50.01,0:16:52.03,Default,,0,0,0,,BEN, LOOK OUT!
+Dialogue: 0,0:16:52.03,0:16:54.02,Default,,0,0,0,,- AAH!
+Dialogue: 0,0:17:05.04,0:17:09.03,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:17:09.04,0:17:10.04,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:17:10.04,0:17:12.03,Default,,0,0,0,,AAH!
+Dialogue: 0,0:17:17.04,0:17:18.04,Default,,0,0,0,,OH!
+Dialogue: 0,0:17:18.04,0:17:21.03,Default,,0,0,0,,UHH!
+Dialogue: 0,0:17:26.03,0:17:28.02,Default,,0,0,0,,[VIDEO GAME MUSIC]
+Dialogue: 0,0:17:53.02,0:17:54.04,Default,,0,0,0,,UHH!
+Dialogue: 0,0:17:56.04,0:17:58.02,Default,,0,0,0,,UH, THE AMPLIFICATION\NOF CURRENTS
+Dialogue: 0,0:17:58.03,0:18:02.03,Default,,0,0,0,,SUGGESTS A FISSION OF UNSTABLE\NAND UNDETERMINABLE ISOTOPES.
+Dialogue: 0,0:18:02.03,0:18:04.04,Default,,0,0,0,,SHUTTING DOWN POWER SOURCE NOW.
+Dialogue: 0,0:18:09.02,0:18:11.03,Default,,0,0,0,,AAH!
+Dialogue: 0,0:18:25.04,0:18:27.03,Default,,0,0,0,,- AAH!
+Dialogue: 0,0:18:33.02,0:18:34.02,Default,,0,0,0,,- OH, YEAH!
+Dialogue: 0,0:18:34.02,0:18:36.04,Default,,0,0,0,,THE BIGGER THEY ARE,\NTHE HARDER THEY FALL.
+Dialogue: 0,0:18:36.04,0:18:38.02,Default,,0,0,0,,- NO!
+Dialogue: 0,0:18:38.03,0:18:41.02,Default,,0,0,0,,I NEED TO ASSURE THE ELVES\NSANTA IS STILL OK.
+Dialogue: 0,0:18:41.02,0:18:44.01,Default,,0,0,0,,WAVE TO THEM.
+Dialogue: 0,0:18:44.02,0:18:46.02,Default,,0,0,0,,- WAY TO GET IT DONE, BEN.
+Dialogue: 0,0:18:46.02,0:18:47.02,Default,,0,0,0,,- UH-OH.
+Dialogue: 0,0:18:47.02,0:18:49.02,Default,,0,0,0,,IT'S NOT WORKING.
+Dialogue: 0,0:18:49.02,0:18:52.01,Default,,0,0,0,,- COME HERE!
+Dialogue: 0,0:18:52.02,0:18:55.03,Default,,0,0,0,,- IF WE DESTROYED THE MACHINE,\NWHY ARE WE STILL ELVES?
+Dialogue: 0,0:18:55.03,0:18:57.02,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:18:57.02,0:18:58.04,Default,,0,0,0,,WHY IS THERE STILL A CURSE?
+Dialogue: 0,0:18:58.04,0:19:00.03,Default,,0,0,0,,- BECAUSE NOW NOBODY\NWILL EVER BE ABLE
+Dialogue: 0,0:19:00.04,0:19:03.03,Default,,0,0,0,,TO EXPERIENCE\NTHE JOY OF CHRISTMAS.
+Dialogue: 0,0:19:03.03,0:19:05.04,Default,,0,0,0,,YOU WILL ALL MAKE ME NEW TOYS.
+Dialogue: 0,0:19:05.04,0:19:07.03,Default,,0,0,0,,MORE PERFECT TOYS.
+Dialogue: 0,0:19:07.03,0:19:10.03,Default,,0,0,0,,WITHOUT MY PERFECT TOYS,\NWHAT WILL SANTA DO?
+Dialogue: 0,0:19:10.03,0:19:14.04,Default,,0,0,0,,- CHRISTMAS ISN'T ABOUT GIVING\NTHE PERFECT TOY.
+Dialogue: 0,0:19:14.04,0:19:17.03,Default,,0,0,0,,IT'S ABOUT THE SPIRIT\NIN WHICH WE GIVE.
+Dialogue: 0,0:19:17.03,0:19:18.03,Default,,0,0,0,,ISN'T THAT RIGHT, KIDS?
+Dialogue: 0,0:19:18.04,0:19:20.02,Default,,0,0,0,,- YEAH.
+Dialogue: 0,0:19:20.02,0:19:23.02,Default,,0,0,0,,BUT I BET GIVING ME A SUMO\NSLAMMER EXTREME SLAMDOWN
+Dialogue: 0,0:19:23.02,0:19:25.03,Default,,0,0,0,,WOULD MAKE YOU FEEL\NREALLY GOOD, HUH, SANTA?
+Dialogue: 0,0:19:25.03,0:19:26.03,Default,,0,0,0,,UHH!
+Dialogue: 0,0:19:26.03,0:19:28.02,Default,,0,0,0,,- WHAT MY DORKY COUSIN MEANS IS
+Dialogue: 0,0:19:28.03,0:19:31.03,Default,,0,0,0,,BEING TOGETHER IS\NWHAT CHRISTMAS IS ALL ABOUT.
+Dialogue: 0,0:19:31.03,0:19:34.02,Default,,0,0,0,,MR. JINGLES, LOOK AT THE KIDS\NYOU'VE KEPT AWAY
+Dialogue: 0,0:19:34.02,0:19:35.04,Default,,0,0,0,,FROM THEIR FAMILIES\NALL THESE CHRISTMASES.
+Dialogue: 0,0:19:35.04,0:19:39.02,Default,,0,0,0,,THEY NEED TO GO HOME.
+Dialogue: 0,0:19:39.03,0:19:41.02,Default,,0,0,0,,- WELL, EVEN IF I WANTED\NTO GIVE AWAY THESE TOYS,
+Dialogue: 0,0:19:41.02,0:19:43.02,Default,,0,0,0,,MY REINDEER CAN'T FLY ANYMORE
+Dialogue: 0,0:19:43.03,0:19:47.02,Default,,0,0,0,,SINCE THE JINGILATOR\NIS DESTROYED.
+Dialogue: 0,0:19:47.02,0:19:49.02,Default,,0,0,0,,- WHO NEEDS RUDOLPH\NTHE RED-NOSED REINDEER
+Dialogue: 0,0:19:49.02,0:19:52.01,Default,,0,0,0,,WHEN YOU'VE GOT\NSTINK THE GASSY ALIEN?
+Dialogue: 0,0:19:56.04,0:20:00.04,Default,,0,0,0,,- YOU ADJUST THIS DIAL TO GO\NWHEREVER YOU WANT ON EARTH.
+Dialogue: 0,0:20:00.04,0:20:04.01,Default,,0,0,0,,- SO THAT'S HOW HE DELIVERS IT\NALL IN ONE NIGHT.
+Dialogue: 0,0:20:04.02,0:20:05.02,Default,,0,0,0,,- COME ON.
+Dialogue: 0,0:20:05.02,0:20:06.04,Default,,0,0,0,,COME ON.
+Dialogue: 0,0:20:06.04,0:20:08.03,Default,,0,0,0,,WE GOTTA GO!
+Dialogue: 0,0:20:23.02,0:20:24.04,Default,,0,0,0,,- CHRISTMAS IN SUMMER?
+Dialogue: 0,0:20:25.01,0:20:26.03,Default,,0,0,0,,COOL!
+Dialogue: 0,0:20:31.02,0:20:33.02,Default,,0,0,0,,[CHEERING]
+Dialogue: 0,0:20:38.03,0:20:41.03,Default,,0,0,0,,[CHIMING]
+Dialogue: 0,0:20:43.02,0:20:44.02,Default,,0,0,0,,- Gwen: [GASP]
+Dialogue: 0,0:20:44.02,0:20:45.02,Default,,0,0,0,,MIDNIGHT.
+Dialogue: 0,0:20:45.02,0:20:47.02,Default,,0,0,0,,I WONDER IF THE CURSE IS LIFTED.
+Dialogue: 0,0:20:59.02,0:21:00.02,Default,,0,0,0,,GRANDPA.
+Dialogue: 0,0:21:00.02,0:21:02.02,Default,,0,0,0,,YOU'RE BACK TO BEING GRANDPA!
+Dialogue: 0,0:21:02.03,0:21:05.03,Default,,0,0,0,,- AND WE'RE BACK\NTO BEING NORMAL.
+Dialogue: 0,0:21:12.04,0:21:14.02,Default,,0,0,0,,SNOW MACHINES.
+Dialogue: 0,0:21:14.02,0:21:16.04,Default,,0,0,0,,GUESS HOLIDAY VILLAGE\NIS NORMAL, TOO.
+Dialogue: 0,0:21:16.04,0:21:19.03,Default,,0,0,0,,- HOLIDAY VILLAGE IS FAR\NFROM NORMAL, YOUNG MAN.
+Dialogue: 0,0:21:19.03,0:21:22.02,Default,,0,0,0,,IT HAPPENS TO BE QUITE SPECIAL.
+Dialogue: 0,0:21:22.02,0:21:23.03,Default,,0,0,0,,DID YOU KNOW I'VE BEEN COMING
+Dialogue: 0,0:21:23.03,0:21:26.04,Default,,0,0,0,,HERE EVERY YEAR SINCE 1932?
+Dialogue: 0,0:21:27.02,0:21:29.04,Default,,0,0,0,,- GRANDPA ELSGOOD, CAN WE GO\NTO THE COCOA FOUNTAIN?
+Dialogue: 0,0:21:29.04,0:21:30.03,Default,,0,0,0,,- HA.
+Dialogue: 0,0:21:30.04,0:21:31.03,Default,,0,0,0,,SKEDADDLE.
+Dialogue: 0,0:21:31.03,0:21:32.03,Default,,0,0,0,,I'LL BE RIGHT THERE, KIDS.
+Dialogue: 0,0:21:32.03,0:21:35.01,Default,,0,0,0,,- YEAH! ALL RIGHT!
+Dialogue: 0,0:21:35.02,0:21:36.03,Default,,0,0,0,,- ELSGOOD?
+Dialogue: 0,0:21:36.03,0:21:38.03,Default,,0,0,0,,- SKEDADDLE?
+Dialogue: 0,0:21:40.03,0:21:42.03,Default,,0,0,0,,- SO, IF WE BROKE THE CURSE,
+Dialogue: 0,0:21:42.04,0:21:45.03,Default,,0,0,0,,ELSGOOD WAS NEVER TRAPPED HERE\NIN THE FIRST PLACE.
+Dialogue: 0,0:21:45.03,0:21:47.04,Default,,0,0,0,,- BUT WHAT ABOUT MR. JINGLES?
+Dialogue: 0,0:21:47.04,0:21:49.04,Default,,0,0,0,,- THIS MIGHT BE YOUR ANSWER.
+Dialogue: 0,0:21:49.04,0:21:52.02,Default,,0,0,0,,"HOLIDAY VILLAGE: FOUNDED BY
+Dialogue: 0,0:21:52.03,0:21:55.04,Default,,0,0,0,,THOMAS JINGLES, 1928.
+Dialogue: 0,0:21:55.04,0:21:57.04,Default,,0,0,0,,IT'S NOT WHAT WE GIVE.
+Dialogue: 0,0:21:57.04,0:22:00.03,Default,,0,0,0,,IT'S THE SPIRIT\NIN WHICH IT IS GIVEN."
+Dialogue: 0,0:22:00.03,0:22:03.04,Default,,0,0,0,,- NOW, WHY DOES THAT\NSOUND FAMILIAR?
+Dialogue: 0,0:22:08.03,0:22:09.04,Default,,0,0,0,,- HEY, GRANDPA.
+Dialogue: 0,0:22:10.02,0:22:12.03,Default,,0,0,0,,ABOUT US NEVER CELEBRATING\NCHRISTMAS ALL TOGETHER...
+Dialogue: 0,0:22:12.03,0:22:13.03,Default,,0,0,0,,- YES, BEN.
+Dialogue: 0,0:22:13.04,0:22:15.05,Default,,0,0,0,,- IT'S COOL WE'RE DOING IT NOW.
+Dialogue: 0,0:22:15.04,0:22:16.04,Default,,0,0,0,,- BEN'S RIGHT.
+Dialogue: 0,0:22:16.04,0:22:20.02,Default,,0,0,0,,BUT COOL MIGHT BE\NTHE WRONG WORD.
+Dialogue: 0,0:22:20.03,0:22:21.04,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:22:21.04,0:22:23.04,Default,,0,0,0,,♪  O WHAT FUN IT IS TO RIDE ♪
+Dialogue: 0,0:22:23.04,0:22:27.03,Default,,0,0,0,,♪ IN AN UN-AIR-CONDITIONED\NSLEIGH ♪ ♪
